@@ -82,7 +82,7 @@ body{background-color:var(--lgray);background-image:linear-gradient(rgba(250,243
 .example-box{background:#F8EFD9;border-radius:16px;padding:18px 20px;border-left:4px solid var(--gold);}
 .example-label{font-size:10.5px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:#8F6F2E;margin-bottom:10px;display:flex;align-items:center;gap:6px;}
 .example-ar-row{display:flex;align-items:center;gap:12px;margin-bottom:8px;}
-.example-ar{font-size:22px;color:var(--navy);direction:rtl;font-family:'Traditional Arabic','Scheherazade New','Amiri',serif;flex:1;}
+.example-ar{font-size:30px;line-height:1.6;color:var(--navy);direction:rtl;font-family:'Traditional Arabic','Scheherazade New','Amiri',serif;flex:1;}
 .example-ar strong{color:var(--orange-dark);font-weight:700;background:rgba(184,146,62,.16);border-radius:6px;padding:1px 6px;}
 .example-fr-row{display:flex;align-items:center;gap:12px;}
 .example-fr{font-size:13.5px;color:rgba(58,41,32,.75);font-style:italic;flex:1;}
@@ -836,24 +836,24 @@ body{background-color:var(--lgray);background-image:linear-gradient(rgba(250,243
     <p class="slide-sub">Cachez la réponse, essayez de vous souvenir, puis vérifiez</p>
     
     <div class="quiz-item">
+      <div class="quiz-q"><span class="qar">سِحْر</span> (sihr) — que signifie ce mot ?</div>
+      <button class="reveal-btn" onclick="toggleReveal(this)">👁️ Voir la réponse</button>
+      <div class="quiz-answer">la magie</div>
+    </div>
+    <div class="quiz-item">
       <div class="quiz-q"><span class="qar">هُدْهُد</span> (hudhud) — que signifie ce mot ?</div>
       <button class="reveal-btn" onclick="toggleReveal(this)">👁️ Voir la réponse</button>
       <div class="quiz-answer">la huppe (oiseau messager de Sulayman)</div>
     </div>
     <div class="quiz-item">
-      <div class="quiz-q"><span class="qar">هَاجَرَ</span> (hajara) — que signifie ce mot ?</div>
+      <div class="quiz-q"><span class="qar">عَرْش</span> (&#x27;arsh) — que signifie ce mot ?</div>
       <button class="reveal-btn" onclick="toggleReveal(this)">👁️ Voir la réponse</button>
-      <div class="quiz-answer">emigrer (pour la cause d&#x27;Allah)</div>
+      <div class="quiz-answer">le trone</div>
     </div>
     <div class="quiz-item">
-      <div class="quiz-q"><span class="qar">صَاعِقَة</span> (sa&#x27;iqah) — que signifie ce mot ?</div>
+      <div class="quiz-q"><span class="qar">حِجَارَة</span> (hijarah) — que signifie ce mot ?</div>
       <button class="reveal-btn" onclick="toggleReveal(this)">👁️ Voir la réponse</button>
-      <div class="quiz-answer">la foudre</div>
-    </div>
-    <div class="quiz-item">
-      <div class="quiz-q"><span class="qar">غَيْب</span> (ghayb) — que signifie ce mot ?</div>
-      <button class="reveal-btn" onclick="toggleReveal(this)">👁️ Voir la réponse</button>
-      <div class="quiz-answer">l&#x27;inconnu</div>
+      <div class="quiz-answer">les pierres</div>
     </div>
     <div class="quiz-item">
       <div class="quiz-q"><span class="qar">حَدِيث</span> (hadith) — que signifie ce mot ?</div>
@@ -861,19 +861,19 @@ body{background-color:var(--lgray);background-image:linear-gradient(rgba(250,243
       <div class="quiz-answer">le recit</div>
     </div>
     <div class="quiz-item">
+      <div class="quiz-q"><span class="qar">نَاقَة</span> (naqah) — que signifie ce mot ?</div>
+      <button class="reveal-btn" onclick="toggleReveal(this)">👁️ Voir la réponse</button>
+      <div class="quiz-answer">la chamelle</div>
+    </div>
+    <div class="quiz-item">
       <div class="quiz-q"><span class="qar">عِبْرَة</span> (&#x27;ibrah) — que signifie ce mot ?</div>
       <button class="reveal-btn" onclick="toggleReveal(this)">👁️ Voir la réponse</button>
       <div class="quiz-answer">la leçon (a tirer d&#x27;un recit)</div>
     </div>
     <div class="quiz-item">
-      <div class="quiz-q"><span class="qar">أَغْرَقَ</span> (aghraqa) — que signifie ce mot ?</div>
+      <div class="quiz-q"><span class="qar">سَفِينَة</span> (safinah) — que signifie ce mot ?</div>
       <button class="reveal-btn" onclick="toggleReveal(this)">👁️ Voir la réponse</button>
-      <div class="quiz-answer">noyer</div>
-    </div>
-    <div class="quiz-item">
-      <div class="quiz-q"><span class="qar">سِحْر</span> (sihr) — que signifie ce mot ?</div>
-      <button class="reveal-btn" onclick="toggleReveal(this)">👁️ Voir la réponse</button>
-      <div class="quiz-answer">la magie</div>
+      <div class="quiz-answer">le navire</div>
     </div>
   </div>
 </div>
