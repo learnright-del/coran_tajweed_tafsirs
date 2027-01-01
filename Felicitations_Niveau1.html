@@ -14,9 +14,11 @@ h1{font-family:'Cormorant Garamond',serif;font-weight:700;color:var(--ink);font-
 .saw{font-family:'Amiri',serif}
 p{margin:0 0 14px}
 .lead{font-size:18.5px;color:var(--ink)}
-.had{background:var(--tint);border-radius:16px;padding:18px 22px;margin:22px 0;border-left:3px solid var(--gold)}
-.had .ar{font-family:'Amiri',serif;font-size:27px;color:var(--terra);direction:rtl;line-height:1.6}
-.had .fr{font-style:italic}.had small{display:block;color:#8b6f62;font-size:13.5px;margin-top:2px}
+.had{background:#9A5A43;color:#FAF1E8;border-radius:18px;padding:26px 28px;margin:24px 0;box-shadow:0 6px 18px rgba(154,90,67,.25)}
+.had .pr{font-size:16px;opacity:.92}
+.had .ar{font-family:'Amiri',serif;font-size:32px;color:#fff;direction:rtl;line-height:1.7;margin:4px 0 6px}
+.had .fr{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:23px;line-height:1.4;color:#fff}
+.had small{display:block;font-size:14px;margin-top:10px;opacity:.9}
 h2{font-family:'Cormorant Garamond',serif;font-weight:700;color:var(--accent);font-size:29px;margin:34px 0 10px;display:flex;align-items:center;gap:14px}
 h2:before,h2:after{content:"";flex:1;height:1px;background:var(--line)}
 .dl{background:linear-gradient(180deg,#f6ebe2,#efdfd3);border:1px solid var(--line);border-radius:18px;padding:24px 22px}
@@ -41,6 +43,7 @@ h2:before,h2:after{content:"";flex:1;height:1px;background:var(--line)}
 .cert input{font-family:'Lora',serif;font-size:17px;padding:13px 18px;border:1.5px solid #d9bfa9;border-radius:40px;width:100%;max-width:380px;background:#fffaf6;color:var(--ink);text-align:center;outline:none}
 .cert input:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(168,99,75,.15)}
 .cert .btn{margin-top:14px;border:0;cursor:pointer}.cert .btn[disabled]{opacity:.6;cursor:wait}
+.medal{width:54px;height:54px;margin:0 auto 10px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e7c98f,#C9A46A 60%,#a9834a);color:#fff;display:grid;place-items:center;font-size:22px;box-shadow:0 4px 10px rgba(169,131,74,.35)}
 #certPrev{display:none;margin:18px auto 0;max-width:100%;border-radius:8px;box-shadow:0 6px 20px rgba(90,50,30,.18)}
 .err{color:#a2452f;font-size:14px;min-height:20px;margin-top:6px}
 @media(max-width:640px){body{padding:16px 10px 40px;font-size:16px;background-attachment:scroll}.card{padding:32px 20px 30px}h1{font-size:38px}.sign{text-align:center;padding:0}.btn{padding:13px 22px}}
@@ -51,18 +54,13 @@ h2:before,h2:after{content:"";flex:1;height:1px;background:var(--line)}
 <div class="conf">✦ ✦ ✦</div>
 <p class="lead">Tu es arrivée jusqu’ici, et c’est une vraie réussite. Semaine après semaine, tu as appris, compris et médité les sourates de <b>An-Nâs jusqu’à Ad-Duhâ</b>. Chaque verset que tu récites aujourd’hui est une lumière que tu portes avec toi.</p>
 <p>Sois fière de ce chemin, et surtout remercie Allah qui te l’a facilité. Qu’Il fasse du Coran le printemps de ton cœur et la lumière de ta poitrine.</p>
-<div class="had"><div>Le Prophète <bdi class="saw">ﷺ</bdi> a dit :</div><div class="ar" lang="ar">خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ</div><div class="fr">« Le meilleur d’entre vous est celui qui apprend le Coran et l’enseigne. »</div><small>Rapporté par Al-Bukhârî (5027)</small></div>
+<div class="had"><div class="pr">Le Prophète <bdi class="saw">ﷺ</bdi> a dit :</div><div class="ar" lang="ar">مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ</div><div class="fr">« Celui qui emprunte un chemin pour y chercher une science, Allah lui facilite par elle un chemin vers le Paradis. »</div><small>Rapporté par Muslim (2699)</small></div>
 <h2>Ton e-book</h2>
 <div class="dl"><div class="book"></div>
 <p style="margin-bottom:16px">Retrouve tous les tafsirs étudiés réunis dans un seul livre, avec une page de garde et un sommaire, prêt à être imprimé ou gardé précieusement.</p>
 <a class="btn main" href="https://learnright-del.github.io/coran_tajweed_tafsirs/Recueil_Tafsir_Learn_Right.pdf" download="Recueil_Tafsir_Learn_Right.pdf" target="_blank" rel="noopener">
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Télécharger mon e-book (PDF)</a>
 <div class="small">22 sourates · 105 pages · d’après le Tafsir d’Ibn Kathir</div></div>
-<h2>Ton certificat</h2>
-<div class="cert"><p>Écris ton prénom et ton nom tels que tu souhaites les voir apparaître, puis télécharge ton certificat de réussite.</p>
-<input id="certName" type="text" maxlength="40" placeholder="Ton prénom et ton nom" autocomplete="name"><br>
-<button class="btn main" id="certBtn" type="button"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg>Obtenir mon certificat (PDF)</button>
-<div class="err" id="certErr"></div><img id="certPrev" alt="Aperçu du certificat"></div>
 <h2>Et maintenant ?</h2>
 <p>Si tu souhaites poursuivre, il existe un <b>deuxième niveau</b> pour l’apprentissage des sourates, de <b>Al-Layl jusqu’à Al-Inshiqâq</b>, avec la même méthode : mémorisation, tafsir et tajweed.</p>
 <div class="chips"><div class="chip"><div class="ca">الليل</div><div class="cf">92 · Al-Layl</div></div><div class="chip"><div class="ca">الشمس</div><div class="cf">91 · Ash-Shams</div></div><div class="chip"><div class="ca">البلد</div><div class="cf">90 · Al-Balad</div></div><div class="chip"><div class="ca">الفجر</div><div class="cf">89 · Al-Fajr</div></div><div class="chip"><div class="ca">الغاشية</div><div class="cf">88 · Al-Ghâshiya</div></div><div class="chip"><div class="ca">الأعلى</div><div class="cf">87 · Al-A‘lâ</div></div><div class="chip"><div class="ca">الطارق</div><div class="cf">86 · At-Târiq</div></div><div class="chip"><div class="ca">البروج</div><div class="cf">85 · Al-Burûj</div></div><div class="chip"><div class="ca">الانشقاق</div><div class="cf">84 · Al-Inshiqâq</div></div></div>
@@ -72,55 +70,4 @@ h2:before,h2:after{content:"";flex:1;height:1px;background:var(--line)}
 <a class="btn ml" href="mailto:contact@learnright.fr?subject=Niveau%202%20%E2%80%93%20Sourates%20Al-Layl%20%C3%A0%20Al-Inshiq%C3%A2q"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>contact@learnright.fr</a>
 </div>
 <div class="sign"><div class="w">Avec toute mon affection et mes invocations,</div><div class="name">Audrey</div><div class="co">Learn Right</div></div>
-</main><script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
-<script>
-(function(){
-var LOGO=document.querySelector('.logo img').src;
-var W=2339,H=1654;
-function fit(ctx,txt,font,size,maxW){do{ctx.font=font.replace('%',size+'px');size-=2}while(ctx.measureText(txt).width>maxW&&size>20);return size}
-function line(ctx,x1,y,x2,c,w){ctx.strokeStyle=c;ctx.lineWidth=w;ctx.beginPath();ctx.moveTo(x1,y);ctx.lineTo(x2,y);ctx.stroke()}
-function star(ctx,x,y,r,c){ctx.fillStyle=c;ctx.beginPath();for(var i=0;i<8;i++){var a=i*Math.PI/4,rr=i%2?r*.38:r;ctx.lineTo(x+rr*Math.cos(a-Math.PI/2),y+rr*Math.sin(a-Math.PI/2))}ctx.closePath();ctx.fill()}
-function draw(name,logo){
- var c=document.createElement('canvas');c.width=W;c.height=H;var x=c.getContext('2d');
- var g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#FBF7F1');g.addColorStop(1,'#F4E9DF');x.fillStyle=g;x.fillRect(0,0,W,H);
- x.strokeStyle='#C9A46A';x.lineWidth=10;x.strokeRect(70,70,W-140,H-140);
- x.strokeStyle='#d9bf98';x.lineWidth=3;x.strokeRect(100,100,W-200,H-200);
- [[100,100],[W-100,100],[100,H-100],[W-100,H-100]].forEach(function(p){x.fillStyle='#FBF7F1';x.beginPath();x.arc(p[0],p[1],34,0,7);x.fill();star(x,p[0],p[1],30,'#C9A46A')});
- x.textAlign='center';x.textBaseline='alphabetic';
- var lh=230,lw=lh*logo.width/logo.height;x.drawImage(logo,W/2-lw/2,150,lw,lh);
- x.fillStyle='#A8634B';x.font='400 66px Amiri';x.direction='rtl';x.fillText('شَهَادَةُ إِتْمَام',W/2,480);x.direction='ltr';
- x.fillStyle='#5A3E34';x.font='700 138px "Cormorant Garamond"';x.fillText('Certificat de réussite',W/2,620);
- line(x,W/2-380,668,W/2-40,'#C9A46A',3);line(x,W/2+40,668,W/2+380,'#C9A46A',3);star(x,W/2,668,20,'#C9A46A');
- x.fillStyle='#6E5246';x.font='italic 400 54px Lora';x.fillText('est décerné avec fierté à',W/2,780);
- var sz=fit(x,name,'400 % SignAudrey',190,W-520);x.fillStyle='#5A3E34';x.fillText(name,W/2,960);
- line(x,W/2-620,1010,W/2+620,'#d9bf98',2);
- x.fillStyle='#6E5246';x.font='400 50px Lora';
- x.fillText('pour avoir appris et compris le tafsir de 22 sourates du Coran,',W/2,1105);
- x.fillText('de la sourate An-Nâs jusqu’à la sourate Ad-Duhâ.',W/2,1175);
- x.fillStyle='#A8634B';x.font='700 46px "Cormorant Garamond"';x.fillText('NIVEAU 1  ·  COURS DE CORAN',W/2,1268);
- x.fillStyle='#9A5A43';x.font='400 56px Amiri';x.direction='rtl';x.fillText('بَارَكَ اللَّهُ فِيكِ',W/2,1365);x.direction='ltr';
- var d=new Date().toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'});
- x.textAlign='center';x.fillStyle='#6E5246';x.font='400 42px Lora';x.fillText('Le '+d,520,1470);line(x,300,1492,740,'#C9A46A',2);
- x.font='italic 400 34px Lora';x.fillText('Date',520,1540);
- x.fillStyle='#5A3E34';x.save();x.translate(W-520,1455);x.rotate(-0.06);x.font='400 120px SignAudrey';x.fillText('Audrey',0,0);x.restore();
- line(x,W-740,1492,W-300,'#C9A46A',2);x.fillStyle='#6E5246';x.font='italic 400 34px Lora';x.fillText('Audrey · Learn Right',W-520,1540);
- return c}
-function run(){
- var inp=document.getElementById('certName'),err=document.getElementById('certErr'),btn=document.getElementById('certBtn');
- var name=inp.value.replace(/\s+/g,' ').trim();
- if(name.length<2){err.textContent='Écris ton prénom et ton nom pour obtenir ton certificat.';inp.focus();return}
- err.textContent='';btn.disabled=true;
- var fonts=['400 60px SignAudrey','700 60px "Cormorant Garamond"','400 60px Lora','italic 400 60px Lora','400 60px Amiri'];
- Promise.all(fonts.map(function(f){return document.fonts.load(f,'Aaé بسم')})).then(function(){
-  var img=new Image();img.onload=function(){
-   var c=draw(name,img);var url=c.toDataURL('image/jpeg',0.92);
-   var pv=document.getElementById('certPrev');pv.src=url;pv.style.display='block';
-   try{var J=window.jspdf.jsPDF;var pdf=new J({orientation:'landscape',unit:'mm',format:'a4'});pdf.addImage(url,'JPEG',0,0,297,210);
-   pdf.save('Certificat_'+name.replace(/[^\wÀ-ÿ-]+/g,'_')+'.pdf')}catch(e){err.textContent='Le téléchargement n’a pas pu démarrer. Réessaie dans un instant.'}
-   btn.disabled=false};img.src=LOGO;
- })}
-document.getElementById('certBtn').addEventListener('click',run);
-document.getElementById('certName').addEventListener('keydown',function(e){if(e.key==='Enter')run()});
-})();
-</script>
-</body></html>
+</main></body></html>
